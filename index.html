@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vishwasree Sunkara — Portfolio</title>
+
+  <!-- Link the external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="assets/main.png" alt="logo">
+        <h1>Vishwasree Sunkara</h1>
+      </div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#resume">Resume</a>
+      </nav>
+    </header>
+
+    <main>
+      <aside class="profile-card">
+        <div class="photo">
+          <img src="assets/main.jpg" alt="photo">
+        </div>
+        <h2>Vishwasree Sunkara</h2>
+        <p>Frontend Developer · Designer</p>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+        </div>
+      </aside>
+
+      <section class="hero">
+        <article id="about">
+          <h2>About Me</h2>
+          <p>
+            Hi! I’m a student with a deep interest in technology, creativity, and innovation.
+             I love turning ideas into projects — from coding and design to writing and 
+             storytelling. I’m motivated by curiosity and the desire to learn something 
+             new every day, and I believe small steps of effort can create big changes over
+              time..
+          </p>
+        </article>
+
+        <section id="projects" class="projects">
+          <div class="project">
+            <h3>Project One</h3>
+            <p>Developing an amazon website for users.</p>
+          </div>
+          <div class="project">
+            <h3>Project Two</h3>
+            <p>Cell phone based remote controller for water pump.</p>
+          </div>
+        </section>
+
+        <section id="contact" class="contact">
+          <h2>Contact Me</h2>
+          <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Message" required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="yr"></span> Vishwasree Sunkara — Built with ❤</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
